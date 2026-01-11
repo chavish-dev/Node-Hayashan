@@ -1,14 +1,13 @@
 const employees = [
     { id: "1", firstName: "aaa", lastName: "bbb" },
-    { id: "2", firstName: "ccc", lastName: "ddd" },
-    { id: "3", firstName: "eee", lastName: "xxx" }
+    { id: "2", firstName: "ccc", lastName: "ddd" }
 ]
 
 exports.getAllEmployees = (req, res) => {
     res.send(employees)
 }
 
-exports.createEmployee = async (req, res) => {
+exports.createEmployee1 = async (req, res) => {
     console.log(req.body);
   await employees.push(req.body)
     if (req.body !== undefined)
